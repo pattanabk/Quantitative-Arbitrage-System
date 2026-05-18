@@ -1,0 +1,16 @@
+venv/
+exc_venv/
+
+__pycache__/
+*.pyc
+
+.env
+
+*.db
+*.db-shm
+*.db-wal
+
+.streamlit/
+
+.idea/
+.vscode/
